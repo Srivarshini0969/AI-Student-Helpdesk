@@ -3,7 +3,7 @@
 **Course:** Building Agentic AI Systems  
 **Course code:** 24CSEN4121  
 **Faculty:** Dr. Srikanth Thota  
-**Deadline:** 21 October 2026
+
 
 ## Problem statement
 

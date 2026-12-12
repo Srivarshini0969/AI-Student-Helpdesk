@@ -20,3 +20,7 @@ venv/
 
 # Generated files
 *.log
+
+# Generated document index
+storage/*
+!storage/.gitkeep

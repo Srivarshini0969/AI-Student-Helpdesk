@@ -238,6 +238,14 @@ end-to-end check requires a valid `GEMINI_API_KEY` and network access.
   showed explicit `GEMINI_API_KEY` setup guidance after submitting a question
   with no key configured. The running Streamlit server also responded with
   HTTP 200.
+
+  ## Live Demo
+
+🚀 [Open AI-Based Student Helpdesk](https://ai-student-helpdesk-jsd8.onrender.com)
+
+## Source Code
+
+[GitHub Repository](https://github.com/Srivarshini0969/AI-Student-Helpdesk)
 - LangChain's Gemini model and AutoGen's Gemini-compatible client/agent
   constructed successfully with a placeholder credential; no successful live
   model request was made. **Live Gemini answering remains unverified** until

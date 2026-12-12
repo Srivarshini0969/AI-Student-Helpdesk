@@ -1,0 +1,11 @@
+id,question,expected_topic,answerable_from_demo_documents
+1,"How do I apply for a bonafide certificate?","Bonafide certificate process",yes
+2,"How do I register for examinations?","Examination registration",yes
+3,"What attendance requirement is stated?","Attendance requirement",yes
+4,"Where can I get a fee receipt?","Fee receipt retrieval",yes
+5,"What are the library timings?","Library hours",yes
+6,"When does course registration close?","Course registration deadline",yes
+7,"How do I request a transfer certificate?","Transfer certificate process",yes
+8,"What do the sample academic regulations say?","Academic regulations",yes
+9,"What attendance requirement applies, and what are the exam registration steps?","Cross-document academic and examination details",yes
+10,"What is the hostel deposit refund policy?","Unknown information / abstention",no

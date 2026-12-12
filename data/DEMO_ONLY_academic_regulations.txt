@@ -1,0 +1,8 @@
+DEMO ONLY — NOT AN OFFICIAL COLLEGE DOCUMENT
+This fictional sample exists only to demonstrate retrieval and must not be treated as real college guidance.
+
+Attendance (fictional demonstration): the sample institution asks students to maintain at least 75% attendance in each course. Students with questions about absences should contact the academic office. This percentage is invented for software testing.
+
+Course registration (fictional demonstration): a sample add/drop window closes on 10 September 2026. This date is invented and is not a real institutional deadline. The registrar's office can clarify registration status.
+
+Academic regulations (fictional demonstration): this sample says students should review the program handbook and consult the academic office about progression requirements. It does not define actual grading, progression, or appeal rules.

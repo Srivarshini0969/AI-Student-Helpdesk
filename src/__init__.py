@@ -1,0 +1,1 @@
+"""Student helpdesk application package."""
